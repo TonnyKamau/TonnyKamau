@@ -2,26 +2,47 @@
 
 # Hi, I'm Tonny Kamau Mwangi 👋
 
-**Software Engineer & Product Implementation Lead · Kenya 🇰🇪**
+**Software Engineer · Building Greener Tech at Greener Earth · Kenya 🇰🇪**
 
-I build practical software for African businesses and households, and stay with it through rollout.
+Crafting sustainable digital solutions that restore balance through technology.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-tonny--kamau.greenon.online-1B7F4B?style=flat-square)](https://tonny-kamau.greenon.online/)
-[![greenon](https://img.shields.io/badge/Products-greenon.online-1B7F4B?style=flat-square)](https://greenon.online/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-tonny--kamau--mwangi-0A66C2?style=flat-square)](https://www.linkedin.com/in/tonny-kamau-mwangi/)
-[![X](https://img.shields.io/badge/X-@TonnyKamau3-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/TonnyKamau3)
+[![Website](https://img.shields.io/badge/🌍_Website-tonny--kamau.greenon.online-black?style=flat-square)](https://tonny-kamau.greenon.online/)
+[![GitHub](https://img.shields.io/badge/GitHub-TonnyKamau-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/TonnyKamau)
+[![Twitter](https://img.shields.io/badge/Twitter-@TonnyKamau3-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/TonnyKamau3)
 
 </div>
 
-## About me
+---
 
-- 💼 Product Implementation Lead at **Primesoft Solutions**, leading the architecture and rollout of **KIT-IFMS** on desktop, web and mobile
-- 🌱 Founder of **[greenon](https://greenon.online/)**, where I build products that cut waste and make everyday work simpler
-- 🎮 Making free browser games, with no account needed
-- 🔐 Cisco Ethical Hacking and Cloud & Network Security certified through Cybershujaa Academy
-- 💬 Ask me about Flutter, Next.js, M-PESA products and getting software adopted by real users
+## 🧑‍💻 About Me
+- 🔭 Currently building sustainable tech solutions at **Greener Earth**
+- 🌱 Passionate about creating systems that reduce waste and improve operational efficiency
+- 💬 Ask me about **Flutter, Next.js, and sustainable tech**
+- 🌍 Impact: Successfully implemented KIT-IFMS, enhancing financial transparency and reducing paper usage
+- 🚀 Vision: Develop software where sustainability and efficiency are embedded into everyday experiences
 
-## Products
+---
+
+## 🛠 Tech Stack
+
+**Languages**
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Frameworks**
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+
+**Tools**
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+---
+
+## 🚀 Experience Highlights
+- **Software Implementation Lead at Greener Earth**: Spearheaded the deployment of KIT-IFMS, improving financial operations for SACCOs and SMEs.
+- **Core Contributor**: Played a vital role in developing digital products aimed at restoring ecological balance through technology.
+
+---
+
+## 📂 Featured Projects
 
 <table>
 <tr>
@@ -56,7 +77,9 @@ Helps you beat procrastination and follow through<br>
 
 **Coming soon:** [HomeLAN](https://homelan.greenon.online/) (secure remote access to your home network) · [Fixi](https://fixi.greenon.online/) (verified local tradespeople) · [Songa](https://songa.greenon.online/) (rides) · [Universal Folder](https://universal-folder.greenon.online/) (file compression)
 
-## Games
+---
+
+## 🎮 Games
 
 Free to play in your browser.
 
@@ -71,7 +94,7 @@ Stop the safari ants before they reach the picnic, or race friends on the same W
 <td width="33%" valign="top">
 <a href="https://shanga.greenon.online/"><img src="images/shanga.jpg" alt="Shanga screenshot" width="100%"></a>
 <br><strong><a href="https://shanga.greenon.online/">Shanga</a></strong><br>
-Turn bead rings to match colours, inspired by East African beadwork<br>
+Turn bead rings to match colours and finish the necklace<br>
 <sub>JavaScript · Canvas · Node.js</sub>
 </td>
 <td width="33%" valign="top">
@@ -83,7 +106,9 @@ A 3D puzzle where time rewinds and your past self helps you<br>
 </tr>
 </table>
 
-## Open source
+---
+
+## 💻 Open Source
 
 | Repository | Description |
 |---|---|
@@ -93,44 +118,18 @@ A 3D puzzle where time rewinds and your past self helps you<br>
 
 **Flutter UI practice:** [food-delivery](https://github.com/TonnyKamau/food-delivery) · [coffee](https://github.com/TonnyKamau/coffee) · [music-flutter](https://github.com/TonnyKamau/music-flutter)
 
-## Tech stack
+---
 
-**Apps**
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-**Web and backend**
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Data**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**Games and networking**
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
-![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=flat-square&logo=openwrt&logoColor=white)
-
-## Writing and talks
-
-- [When Did Fixing Something Become More Expensive Than Replacing It?](https://greenon.online/blog/when-did-fixing-something-become-more-expensive-than-replacing-it)
-- [What Actually Works in Kenya? Follow the Behaviour, Not the Ideas](https://greenon.online/blog/what-actually-works-in-kenya)
-- [Building a Product Is Only Half the Job. You Still Have to Sell It.](https://greenon.online/blog/building-a-product-is-only-half-the-job-you-still-have-to-sell-it)
-
-More on the [greenon blog](https://greenon.online/blog). I also speak at tech meetups about ethics in software development.
+## 🏆 Writing & Talks
+- **Guest Speaker**: Discussed the importance of integrating ethical considerations in tech development at various tech meetups.
+- **Blog**: Regularly write about technology's role in sustainability on the [greenon blog](https://greenon.online/blog).
 
 ---
 
-<div align="center">
+## 📫 Let's Connect
+- Reach out on [Twitter](https://twitter.com/TonnyKamau3)
+- Explore more on my [Website](https://tonny-kamau.greenon.online/)
 
-*"Technology should help restore balance and not create more imbalance."*
+> "Technology should help restore balance and not create more imbalance."
 
-**Open to collaboration.** [Let's talk](https://tonny-kamau.greenon.online/)
-
-</div>
+---
