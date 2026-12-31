@@ -2,7 +2,7 @@
 
 # Hi, I'm Tonny Kamau Mwangi 👋
 
-**Software Engineer · Building Greener Tech at Greener Earth · Kenya 🇰🇪**
+**Software Engineer · Building Greener Tech at greenon · Kenya 🇰🇪**
 
 Crafting sustainable digital solutions that restore balance through technology.
 
@@ -15,7 +15,8 @@ Crafting sustainable digital solutions that restore balance through technology.
 ---
 
 ## 🧑‍💻 About Me
-- 🔭 Currently building sustainable tech solutions at **Greener Earth**
+- 🌗 By day I help people get unstuck with their software. After hours I build the kind that needs less rescuing
+- 🔭 Currently growing **[greenon](https://greenon.online/)**, my own company for sustainable tech
 - 🌱 Passionate about creating systems that reduce waste and improve operational efficiency
 - 💬 Ask me about **Flutter, Next.js, and sustainable tech**
 - 🌍 Impact: Successfully implemented KIT-IFMS, enhancing financial transparency and reducing paper usage
@@ -37,8 +38,8 @@ Crafting sustainable digital solutions that restore balance through technology.
 ---
 
 ## 🚀 Experience Highlights
-- **Software Implementation Lead at Greener Earth**: Spearheaded the deployment of KIT-IFMS, improving financial operations for SACCOs and SMEs.
-- **Core Contributor**: Played a vital role in developing digital products aimed at restoring ecological balance through technology.
+- **KIT-IFMS**: Led the rollout, improving financial operations for SACCOs and SMEs.
+- **Founder of [greenon](https://greenon.online/)**: Building digital products aimed at restoring ecological balance through technology.
 
 ---
 
