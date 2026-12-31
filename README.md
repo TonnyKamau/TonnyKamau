@@ -2,7 +2,7 @@
 
 # Hi, I'm Tonny Kamau Mwangi 👋
 
-**Software Engineer & Product Implementation Lead · Nakuru, Kenya 🇰🇪**
+**Software Engineer & Product Implementation Lead · Kenya 🇰🇪**
 
 I build practical software for African businesses and households, and stay with it through rollout.
 
